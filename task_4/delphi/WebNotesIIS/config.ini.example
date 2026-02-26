@@ -1,0 +1,14 @@
+[db]
+; SQL Server instance (examples: .\SQLEXPRESS, localhost, SERVERNAME\INSTANCE)
+server=.\SQLEXPRESS
+
+; Database name (created by db/schema_mssql.sql)
+database=NotesWebApp
+
+; If True -> Windows Integrated Security (recommended for local demo)
+windows_auth=True
+
+; If windows_auth=False -> use SQL login:
+username=sa
+password=change_me
+
